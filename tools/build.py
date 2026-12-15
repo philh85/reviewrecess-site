@@ -61,7 +61,7 @@ def page(path, title, desc, body, out, noindex=False, og_image='/assets/img/og-i
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{E(full)}</title>
 <meta name="description" content="{E(desc)}">
-{'<meta name="robots" content="noindex">' if noindex else f'<link rel="canonical" href="{canon}">'}
+{('<meta name="p:domain_verify" content="558e7f661475d0c6673ea7f8d89ae5c8"/>\n' if path == '/' else '')}{'<meta name="robots" content="noindex">' if noindex else f'<link rel="canonical" href="{canon}">'}
 <meta name="theme-color" content="#151c20">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
